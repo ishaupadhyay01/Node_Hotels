@@ -17,7 +17,7 @@ router.post('/', async(req, res)=> {
     }
 });
 
-// isha upadhyay
+// isha upadhyay is here
 router.get('/', async(req, res)=>{
     try{
         const data = await MenuItem.find();
